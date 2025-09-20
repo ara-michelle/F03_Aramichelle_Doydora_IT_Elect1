@@ -1,12 +1,12 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
-import ColorChanger from './ColorChanger';
-import CounterApp from './CounterApp';
+import ChatScreen from './ChatScreent';
+import CommentSection from './CommentSection';
 export default function App() {
   return (
     <View style={styles.container}>
-      <ColorChanger/>
-      <CounterApp/>
+      <ChatScreen/>
+      <CommentSection/>
     </View>
   );
 }
